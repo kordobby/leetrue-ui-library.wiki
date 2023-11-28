@@ -8,7 +8,7 @@ yarn add -D @emotion/babel-plugin
 ```json
 {
   "compilerOptions": {
-    "jsxImportSource": "@emotion/react", // 이 부분만 추가
+    "jsxImportSource": "@emotion/react",
   }
 }
 ```
